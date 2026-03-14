@@ -1,0 +1,1829 @@
+# Copyright (C) 2026 asterthemes
+# This file is distributed under the GNU General Public License v3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Food Joint 1.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/fast-food-joint\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-17T10:58:10+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: fast-food-joint\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Fast Food Joint"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+#: theme-library/function-files/template-functions.php:321
+msgid "https://asterthemes.com/products/free-fast-food-wordpress-theme"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The Fast Food Joint Theme is a visually dynamic, SEO-friendly, and feature-rich template designed for fast food outlets, burger joints, pizza shops, fried chicken restaurants, taco stands, sandwich bars, wrap cafés, salad shops, food trucks, drive-thru restaurants, quick-service eateries, and international fast food chains looking to build a strong online presence. With its sleek, responsive, and mobile-friendly design, it highlights mouthwatering menus featuring burgers, fried chicken, tacos, pizzas, wraps, salads, breakfast specials, and late-night snacks. Perfect for promoting fast food deals, meal combos, catering services, dine-in experiences, and takeaway orders, this theme ensures your website looks appealing and functions flawlessly across all devices. It includes customizable sections for specials, fast food promotions, customer reviews, and gallery displays to showcase signature dishes. The layout integrates seamlessly with the WooCommerce plugin for online ordering, payment processing, and fast food delivery services, making it easy to attract more customers and boost sales. Designed with modern aesthetics, optimized loading speed, and engaging visuals, the Fast Food Joint theme gives eateries the tools to grow their brand, engage food lovers, and deliver exceptional dining experiences both online and offline."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "asterthemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://asterthemes.com"
+msgstr ""
+
+#. translators: 1: title.
+#: comments.php:26
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:32
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:59
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:67
+#: theme-library/customizer/theme-options/single-post-options.php:153
+msgid "Leave a Reply"
+msgstr ""
+
+#: functions.php:35
+msgid "Primary"
+msgstr ""
+
+#: functions.php:104
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:106
+msgid "Add widgets here."
+msgstr ""
+
+#: functions.php:118
+msgid "Footer  "
+msgstr ""
+
+#: functions.php:120
+msgid "The Footer Widget Area"
+msgstr ""
+
+#: functions.php:225
+msgid "https://asterthemes.com/products/food-joint-wordpress-theme"
+msgstr ""
+
+#: functions.php:228
+msgid "https://asterthemes.com/products/fast-food-joint"
+msgstr ""
+
+#: functions.php:231
+msgid "https://wordpress.org/support/theme/fast-food-joint/"
+msgstr ""
+
+#: functions.php:234
+msgid "https://wordpress.org/support/theme/fast-food-joint/reviews/"
+msgstr ""
+
+#: functions.php:237
+msgid "https://demo.asterthemes.com/fast-food-joint/"
+msgstr ""
+
+#: functions.php:240
+msgid "https://demo.asterthemes.com/docs/fast-food-joint-free/"
+msgstr ""
+
+#: functions.php:243
+msgid "https://demo.asterthemes.com/docs/fast-food-joint-pro/"
+msgstr ""
+
+#: functions.php:246
+msgid "https://asterthemes.com/products/wp-theme-bundle"
+msgstr ""
+
+#: functions.php:316
+msgid "Demo import settings have been reset."
+msgstr ""
+
+#: functions.php:318
+msgid "Permission denied."
+msgstr ""
+
+#: header.php:29
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:38
+msgid "Loading..."
+msgstr ""
+
+#: sidebar.php:21
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:25
+#: theme-library/function-files/class-breadcrumb-trail.php:252
+msgid "Archives"
+msgstr ""
+
+#: sidebar.php:36
+#: theme-library/function-files/template-functions.php:465
+msgid "Categories"
+msgstr ""
+
+#: sidebar.php:48
+msgid "Tags"
+msgstr ""
+
+#: sidebar.php:64
+#: theme-library/function-files/template-functions.php:429
+msgid "Recent Posts"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:25
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:38
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:45
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:27
+#: template-parts/content-single.php:56
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:41
+#: theme-library/function-files/template-tags.php:268
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-single.php:43
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/content-video.php:75
+msgid "Read More"
+msgstr ""
+
+#: theme-library/customizer.php:49
+msgid "Fast Food Joint Pro"
+msgstr ""
+
+#: theme-library/customizer.php:50
+msgid "Buy Pro"
+msgstr ""
+
+#: theme-library/customizer.php:65
+msgid "Documentation"
+msgstr ""
+
+#: theme-library/customizer.php:66
+msgid "Free Doc"
+msgstr ""
+
+#: theme-library/customizer/colors.php:23
+msgid "Primary Color"
+msgstr ""
+
+#: theme-library/customizer/custom-controls/custom-controls.php:144
+msgid "Reset"
+msgstr ""
+
+#: theme-library/customizer/custom-controls/custom-controls.php:161
+msgid "Select a Category"
+msgstr ""
+
+#: theme-library/customizer/custom-controls/icon-control.php:26
+msgctxt "placeholder"
+msgid "Search Icon"
+msgstr ""
+
+#: theme-library/customizer/front-page-options.php:12
+msgid "Front Page Options"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:13
+msgid "What We Do Section"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:32
+msgid "Enable What We Do Section"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:58
+msgid "What We Do Image 1"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:74
+msgid "What We Do Image 2"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:89
+msgid "What We Do Image 3"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:107
+msgid "What We Do Heading"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:127
+msgid "What We Do Content"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:147
+msgid "What We Do Button Label"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/about.php:167
+msgid "What We Do Button Link"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/banner.php:13
+#: theme-library/function-files/template-functions.php:179
+msgid "Banner Section"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/banner.php:32
+msgid "Enable Banner Section"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/banner.php:61
+msgid "Select Banner Slider Content Type"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/banner.php:67
+msgid "Page"
+msgstr ""
+
+#: theme-library/customizer/front-page-options/banner.php:68
+msgid "Post"
+msgstr ""
+
+#. translators: %d: Post Count.
+#: theme-library/customizer/front-page-options/banner.php:87
+msgid "Select Post %d"
+msgstr ""
+
+#. translators: %d: Page Count.
+#: theme-library/customizer/front-page-options/banner.php:108
+msgid "Select Page %d"
+msgstr ""
+
+#. translators: %d: Button Lable Count.
+#: theme-library/customizer/front-page-options/banner.php:130
+msgid "Button Label %d"
+msgstr ""
+
+#. translators: %d: Button Link Count.
+#: theme-library/customizer/front-page-options/banner.php:151
+msgid "Button Link %d"
+msgstr ""
+
+#: theme-library/customizer/theme-options.php:12
+#: theme-library/getting-started/tabs/help-panel.php:65
+msgid "Theme Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:15
+msgid "404 Page"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:24
+msgid "404 Page Not Found"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:33
+msgid "Title"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:45
+msgid "404 Page Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:57
+msgid "404 Page Title"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:68
+msgid "404 Page Text"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:80
+msgid "404 Button Label"
+msgstr ""
+
+#: theme-library/customizer/theme-options/404page-customize-setting.php:91
+msgid "404 Button Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/excerpt.php:13
+msgid "Excerpt"
+msgstr ""
+
+#: theme-library/customizer/theme-options/excerpt.php:30
+msgid "Excerpt Length (no. of words)"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:13
+msgid "Footer Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:24
+msgid "Footer Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:43
+msgid "Show / Hide Footer"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:64
+msgid "Select Widget Column"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:65
+msgid "Note: Default footer widgets are shown. Add your preferred widgets in (Appearance > Widgets > Footer) to see changes."
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:70
+#: theme-library/customizer/theme-options/footer-options.php:161
+#: theme-library/customizer/theme-options/theme-options.php:550
+msgid "None"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:71
+msgid "1 Column"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:72
+msgid "2 Column"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:73
+msgid "3 Column"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:74
+msgid "4 Column"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:86
+msgid "Footer Background Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:97
+msgid "Footer Background Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:114
+msgid "Footer Background Attatchment"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:116
+msgid "fixed"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:117
+msgid "scroll"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:137
+msgid "Footer Image Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:142
+#: theme-library/customizer/theme-options/footer-options.php:187
+#: theme-library/customizer/theme-options/footer-options.php:261
+#: theme-library/customizer/theme-options/footer-social.php:263
+msgid "Center"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:143
+msgid "Top"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:144
+msgid "Bottom"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:156
+msgid "Footer Heading Text Transform"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:162
+#: theme-library/customizer/theme-options/theme-options.php:551
+msgid "Capitalize"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:163
+#: theme-library/customizer/theme-options/theme-options.php:552
+msgid "Uppercase"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:164
+#: theme-library/customizer/theme-options/theme-options.php:553
+msgid "Lowercase"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:180
+msgid "Footer Heading Alignment "
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:185
+#: theme-library/customizer/theme-options/footer-options.php:259
+#: theme-library/customizer/theme-options/footer-social.php:261
+#: theme-library/customizer/theme-options/woocommerce-setting.php:90
+msgid "Left"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:186
+#: theme-library/customizer/theme-options/footer-options.php:260
+#: theme-library/customizer/theme-options/footer-social.php:262
+#: theme-library/customizer/theme-options/woocommerce-setting.php:91
+msgid "Right"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:198
+msgid "Copyright Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:217
+msgid "Show / Hide Copyright"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:235
+msgid "Copyright Text"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:254
+msgid "Copyright Alignment "
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:279
+msgid "Copyright Font Size "
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:295
+msgid "Scroll Top Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:314
+msgid "Enable Scroll Top Button"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:333
+msgid "Scroll Top Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:345
+msgid "Scroll Top Button Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:350
+msgid "Bottom Right"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:351
+msgid "Bottom Left"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:352
+msgid "Bottom Center"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:362
+msgid "Scroll to Top Button Shape"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:367
+msgid "Box"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:368
+msgid "Curved Box"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-options.php:369
+msgid "Circle"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:12
+msgid "Footer Social Icons"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:22
+msgid "Footer Icon Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:41
+msgid "Show / Hide Footer Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:60
+msgid "Facebook Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:81
+msgid "Facebook Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:100
+msgid "Twitter Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:121
+msgid "Twitter Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:139
+msgid "Instagram Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:160
+msgid "Instagram Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:178
+msgid "Linkedin Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:199
+msgid "Linkedin Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:217
+msgid "Youtube Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:238
+msgid "Youtube Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/footer-social.php:256
+msgid "Icon Alignment "
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:15
+msgid "Page Title"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:32
+msgid "Page Header Visibility"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:38
+msgid "Show on all devices"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:39
+msgid "Hide on Tablet"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:40
+msgid "Hide on Mobile"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:41
+msgid "Hide on Tablet & Mobile"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:42
+msgid "Hide on all devices"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:54
+msgid "Page Title BG Image & Color Setting"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:73
+msgid "Page Title Background Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:85
+msgid "Background Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:87
+msgid "Choose either a background image or a color. If a background image is selected, the background color will not be visible."
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:99
+msgid "Image Height"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:117
+msgid "Page Title Background Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:127
+msgid "Set Height"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:128
+msgid "This setting controls the page title height when no background image is set. If a background image is set, this setting will not apply."
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:144
+msgid "Page Title Styling Setting"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:156
+msgid "Page Title Heading Tag"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:160
+msgid "H1"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:161
+msgid "H2"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:162
+msgid "H3"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:163
+msgid "H4"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:164
+msgid "H5"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:165
+msgid "H6"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:166
+msgid "p"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:167
+msgid "a"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:168
+msgid "div"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:169
+msgid "span"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:181
+msgid "Style"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:183
+msgid "\"Flex Layout Style\" wont work below 600px (mobile media)"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:187
+msgid "Classic"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:188
+msgid "Aligned Right"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:189
+msgid "Centered Focus"
+msgstr ""
+
+#: theme-library/customizer/theme-options/page-title.php:190
+msgid "Flex Layout"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:12
+msgid "Post Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:31
+msgid "Add Date Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:51
+#: theme-library/customizer/theme-options/single-post-options.php:32
+msgid "Show / Hide Date"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:71
+msgid "Add Author Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:91
+#: theme-library/customizer/theme-options/single-post-options.php:52
+msgid "Show / Hide Author"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:111
+msgid "Add Comments Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:131
+#: theme-library/customizer/theme-options/single-post-options.php:73
+msgid "Show / Hide Comments"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:151
+msgid "Add Time Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:171
+#: theme-library/customizer/theme-options/single-post-options.php:93
+msgid "Show / Hide Time"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:191
+#: theme-library/customizer/theme-options/single-post-options.php:113
+msgid "Show / Hide Category"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:211
+msgid "Show / Hide Featured Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:231
+msgid "Show / Hide Post Heading"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:251
+msgid "Show / Hide Post Content"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:263
+#: theme-library/customizer/theme-options/post-options.php:315
+msgid "Blog Content Alignment"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:280
+msgid "Archive/Blogs Layout Setting"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:297
+msgid "Select Posts Layout"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:301
+msgid "Column 1"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:302
+msgid "Column 2"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:303
+msgid "Column 3"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:304
+msgid "Column 4"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:332
+msgid "Read More Button Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:352
+msgid "Show / Hide Read More Button"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:371
+msgid "Read More Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:388
+msgid "Read More Button Text"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:408
+msgid "Featured Image Dimension"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:411
+msgid "Default"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:412
+msgid "Custom Image Size"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:414
+msgid "Note: If you select \"Custom Image Size\", you can set a custom width and height up to 950px."
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:430
+msgid "Featured Image Custom Width"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:434
+#: theme-library/customizer/theme-options/post-options.php:456
+#: theme-library/customizer/theme-options/theme-options.php:529
+msgid "300"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:452
+msgid "Featured Image Custom Height"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:475
+msgid "Featured Image Border Radius"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:500
+msgid "Show / Hide Post Animation"
+msgstr ""
+
+#: theme-library/customizer/theme-options/post-options.php:516
+msgid "First Cap (First Capital Letter)"
+msgstr ""
+
+#: theme-library/customizer/theme-options/related-post-options.php:12
+msgid "Related Post Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/related-post-options.php:24
+msgid "Enable / Disable Related Post Section"
+msgstr ""
+
+#: theme-library/customizer/theme-options/related-post-options.php:43
+msgid "Show / Hide Related Posts"
+msgstr ""
+
+#: theme-library/customizer/theme-options/related-post-options.php:63
+msgid "Number of Related Posts to Display"
+msgstr ""
+
+#: theme-library/customizer/theme-options/related-post-options.php:85
+msgid "Related Posts Label"
+msgstr ""
+
+#: theme-library/customizer/theme-options/reset-theme-settings.php:12
+msgid "Reset Theme Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/reset-theme-settings.php:22
+msgid "Reset Theme"
+msgstr ""
+
+#: theme-library/customizer/theme-options/reset-theme-settings.php:33
+msgid "Reset Demo Import"
+msgstr ""
+
+#: theme-library/customizer/theme-options/reset-theme-settings.php:49
+msgid "Reset Global Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:12
+msgid "Sidebar Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:23
+msgid "Global Sidebar Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:41
+#: theme-library/customizer/theme-options/sidebar-position.php:76
+#: theme-library/customizer/theme-options/sidebar-position.php:111
+msgid "Select Sidebar Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:45
+#: theme-library/customizer/theme-options/sidebar-position.php:80
+#: theme-library/customizer/theme-options/sidebar-position.php:115
+msgid "Right Sidebar"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:46
+#: theme-library/customizer/theme-options/sidebar-position.php:81
+#: theme-library/customizer/theme-options/sidebar-position.php:116
+msgid "Left Sidebar"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:47
+#: theme-library/customizer/theme-options/sidebar-position.php:82
+#: theme-library/customizer/theme-options/sidebar-position.php:117
+msgid "No Sidebar"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:59
+msgid "Post Sidebar Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:94
+msgid "Page Sidebar Position"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:128
+msgid "Sidebar Width Setting"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:141
+msgid "Adjust Sidebar Width"
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:142
+msgid "Adjust the width of the sidebar."
+msgstr ""
+
+#: theme-library/customizer/theme-options/sidebar-position.php:159
+msgid "Sidebar Widgets Heading Font Size "
+msgstr ""
+
+#: theme-library/customizer/theme-options/single-post-options.php:12
+msgid "Single Post Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/single-post-options.php:133
+msgid "Show / Hide Tag"
+msgstr ""
+
+#: theme-library/customizer/theme-options/single-post-options.php:151
+msgid "Comment Title"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:19
+msgid "General Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:30
+msgid "Enable / Disable Site Preloader Section"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:49
+msgid "Enable Preloader"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:68
+msgid "Select Preloader Styles"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:72
+msgid "Style 1"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:73
+msgid "Style 2"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:74
+msgid "Style 3"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:92
+msgid "Preloader Background Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:112
+msgid "Preloader Background Image"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:128
+msgid "Enable / Disable Pagination Section"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:148
+msgid "Enable Pagination"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:168
+msgid "Pagination Type"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:174
+msgid "Default (Older/Newer)"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:175
+msgid "Numeric"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:189
+msgid "Enable / Disable Breadcrumb Section"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:210
+msgid "Enable Breadcrumb"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:228
+msgid "Separator"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:245
+msgid "Website Layout Setting"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:264
+msgid "Boxed Layout"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:281
+msgid "Set Width"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:282
+msgid "Adjust the width around the website layout by moving the slider. Use this setting to customize the appearance of your site to fit your design preferences."
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:304
+msgid "Header Options"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:324
+msgid "Enable Sticky Header"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:344
+msgid "Enable Search Section"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:363
+msgid "Button Label"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:382
+msgid "Button Link"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:402
+msgid "Topbar Text"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:423
+msgid "Topbar Email Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:441
+msgid "Topbar Email"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:462
+msgid "Topbar Location Icon"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:480
+msgid "Topbar Location"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:493
+msgid "Menu Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:507
+msgid "Menu Font Size "
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:525
+msgid "Menu Font Weight"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:527
+msgid "100"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:528
+msgid "200"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:530
+msgid "400"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:531
+msgid "500"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:532
+msgid "600"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:533
+msgid "700"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:534
+msgid "800"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:535
+msgid "900"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:548
+msgid "Menu Text Transform"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:571
+msgid "Menu Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:591
+msgid "Sub Menu Color"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:614
+msgid "Enable Site Logo"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:635
+msgid "Enable Site Title"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:656
+msgid "Enable Tagline"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:672
+msgid "Site Title Font Size "
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:686
+msgid "Adjust Site Logo Width"
+msgstr ""
+
+#: theme-library/customizer/theme-options/theme-options.php:687
+msgid "This setting controls the Width of Site Logo"
+msgstr ""
+
+#: theme-library/customizer/theme-options/typography-setting.php:14
+msgid "Typography Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/typography-setting.php:29
+msgid "Site Title Font Family"
+msgstr ""
+
+#: theme-library/customizer/theme-options/typography-setting.php:49
+msgid "Site Description Font Family"
+msgstr ""
+
+#: theme-library/customizer/theme-options/typography-setting.php:69
+msgid "Heading Font Family"
+msgstr ""
+
+#: theme-library/customizer/theme-options/typography-setting.php:89
+msgid "Content Font Family"
+msgstr ""
+
+#: theme-library/customizer/theme-options/woocommerce-setting.php:13
+msgid "WooCommerce Settings"
+msgstr ""
+
+#: theme-library/customizer/theme-options/woocommerce-setting.php:26
+msgid "Products Per Page"
+msgstr ""
+
+#: theme-library/customizer/theme-options/woocommerce-setting.php:41
+msgid "Products Per Row"
+msgstr ""
+
+#: theme-library/customizer/theme-options/woocommerce-setting.php:66
+msgid "Show / Hide Related product"
+msgstr ""
+
+#: theme-library/customizer/theme-options/woocommerce-setting.php:84
+msgid "Product Sale Position"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:248
+msgid "Browse:"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:249
+msgctxt "breadcrumbs aria label"
+msgid "Breadcrumbs"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:250
+#: theme-wizard/whizzie.php:257
+msgid "Home"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:251
+msgid "404 Not Found"
+msgstr ""
+
+#. Translators: %s is the search query.
+#: theme-library/function-files/class-breadcrumb-trail.php:254
+msgid "Search results for: %s"
+msgstr ""
+
+#. Translators: %s is the page number.
+#: theme-library/function-files/class-breadcrumb-trail.php:256
+msgid "Page %s"
+msgstr ""
+
+#. Translators: %s is the page number.
+#: theme-library/function-files/class-breadcrumb-trail.php:258
+msgid "Comment Page %s"
+msgstr ""
+
+#. Translators: Minute archive title. %s is the minute time format.
+#: theme-library/function-files/class-breadcrumb-trail.php:260
+msgid "Minute %s"
+msgstr ""
+
+#. Translators: Weekly archive title. %s is the week date format.
+#: theme-library/function-files/class-breadcrumb-trail.php:262
+msgid "Week %s"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:747
+msgctxt "minute and hour archives time format"
+msgid "g:i a"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:765
+msgctxt "minute archives time format"
+msgid "i"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:783
+msgctxt "hour archives time format"
+msgid "g a"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:800
+#: theme-library/function-files/class-breadcrumb-trail.php:830
+#: theme-library/function-files/class-breadcrumb-trail.php:870
+#: theme-library/function-files/class-breadcrumb-trail.php:898
+#: theme-library/function-files/class-breadcrumb-trail.php:1252
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:801
+#: theme-library/function-files/class-breadcrumb-trail.php:871
+#: theme-library/function-files/class-breadcrumb-trail.php:1257
+msgctxt "monthly archives date format"
+msgid "F"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:802
+#: theme-library/function-files/class-breadcrumb-trail.php:1262
+msgctxt "daily archives date format"
+msgid "j"
+msgstr ""
+
+#: theme-library/function-files/class-breadcrumb-trail.php:831
+msgctxt "weekly archives date format"
+msgid "W"
+msgstr ""
+
+#: theme-library/function-files/customizer-settings-functions.php:99
+msgid "Page Not Found"
+msgstr ""
+
+#: theme-library/function-files/customizer-settings-functions.php:101
+msgid "Search Results for: "
+msgstr ""
+
+#: theme-library/function-files/customizer-settings-functions.php:103
+#: theme-wizard/whizzie.php:275
+msgid "Blogs"
+msgstr ""
+
+#: theme-library/function-files/customizer-settings-functions.php:105
+msgid "Shop"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:41
+#: theme-library/function-files/template-functions.php:58
+#: theme-library/function-files/template-functions.php:72
+#: theme-library/function-files/template-functions.php:86
+msgid "--Select--"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:180
+msgid "About Us Section"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:321
+msgid "by"
+msgstr ""
+
+#. translators: %s: WordPress.org URL
+#: theme-library/function-files/template-functions.php:323
+msgid " | Powered by %s"
+msgstr ""
+
+#. translators: %s: WordPress.org URL
+#: theme-library/function-files/template-functions.php:323
+msgid "https://wordpress.org/"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:344
+msgid "Facebook"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:350
+msgid "Twitter"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:356
+msgid "Instagram"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:362
+msgid "Linkedin"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:368
+msgid "Youtube"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:422
+msgid "Search Here"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:446
+msgid "Recent Comments"
+msgstr ""
+
+#. translators: %s: details.
+#: theme-library/function-files/template-functions.php:456
+msgid "Comment on %s"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:464
+msgid "footer1"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:529
+msgid "Welcome to Fast Food Joint"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:530
+msgid "Explore the features of our Pro Theme and take your Fast Food Joint journey to the next level."
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:531
+msgid "Get Started With Theme By Clicking On Getting Started."
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:533
+msgid "Get started"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:534
+msgid "View Demo"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:535
+msgid "Buy Now"
+msgstr ""
+
+#: theme-library/function-files/template-functions.php:536
+msgid "Get Bundle"
+msgstr ""
+
+#. translators: %s: comment count
+#: theme-library/function-files/template-tags.php:126
+#: theme-library/function-files/template-tags.php:150
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: post time
+#: theme-library/function-files/template-tags.php:176
+#: theme-library/function-files/template-tags.php:197
+msgid "Posted at %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: theme-library/function-files/template-tags.php:256
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of tags.
+#: theme-library/function-files/template-tags.php:259
+msgid "Tagged %1$s"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:15
+#: theme-library/getting-started/getting-started.php:16
+#: theme-library/getting-started/getting-started.php:92
+msgid "Getting Started"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:63
+msgid "Get Premium"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:64
+#: theme-library/getting-started/tabs/link-panel.php:24
+msgid "Live Demo"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:65
+msgid "Customize Theme"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:69
+msgid "Import Theme Demo"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:72
+msgid "Visit Your Website"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:80
+#: theme-library/getting-started/tabs/link-panel.php:34
+msgid "WP Theme Bundle"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:81
+#: theme-library/getting-started/tabs/link-panel.php:35
+msgid "Get access to a collection of premium WordPress themes in one bundle. Enjoy effortless website building, full customization, and dedicated customer support for a smooth, professional web experience."
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:82
+#: theme-library/getting-started/tabs/link-panel.php:22
+#: theme-library/getting-started/tabs/link-panel.php:36
+msgid "Go Pro"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:83
+#: theme-library/getting-started/tabs/link-panel.php:37
+msgid "Exclusive Theme Bundle - $79"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:97
+msgid "Free Vs Pro"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:110
+#: theme-library/getting-started/getting-started.php:112
+msgid "Review Theme"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:116
+#: theme-library/getting-started/getting-started.php:118
+msgid "Contact Support"
+msgstr ""
+
+#: theme-library/getting-started/getting-started.php:122
+#: theme-library/getting-started/getting-started.php:124
+#: theme-library/getting-started/tabs/help-panel.php:13
+msgid "Free Theme Documentation"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:15
+msgid "Theme Feature"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:16
+msgid "Basic Version"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:17
+msgid "Premium Version"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:23
+msgid "Header Background Color"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:28
+msgid "Custom Navigation Logo Or Text"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:33
+msgid "Hide Logo Text"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:39
+msgid "Premium Support"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:44
+msgid "Fully SEO Optimized"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:49
+msgid "Recent Posts Widget"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:55
+msgid "Easy Google Fonts"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:60
+msgid "Pagespeed Plugin"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:65
+msgid "Only Show Header Image On Front Page"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:70
+msgid "Show Header Everywhere"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:75
+msgid "Custom Text On Header Image"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:80
+msgid "Full Width (Hide Sidebar)"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:85
+msgid "Only Show Upper Widgets On Front Page"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:90
+msgid "Replace Copyright Text"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:95
+msgid "Customize Upper Widgets Colors"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:103
+msgid "View Premium Version"
+msgstr ""
+
+#: theme-library/getting-started/tabs/free-vs-pro-panel.php:104
+msgid "Checkout Pro"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:12
+msgid "Quick Setup for Home Page"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:16
+msgid "1) Go to the Dashboard. navigate to pages, add a new one, and label it \"home\" or whatever else you like.The page has now been created."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:17
+msgid "2) Go back to the Dashboard and then select Settings."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:18
+msgid "3) Then Go to readings in the setting."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:19
+msgid "4) There are 2 options your latest post or static page."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:20
+msgid "5) Select static page and select from the dropdown you wish to use as your home page, save changes."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:21
+msgid "6) You can set the home page in this manner."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:23
+msgid "Setup Banner Section"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:25
+#: theme-library/getting-started/tabs/help-panel.php:33
+msgid "1) Go to Dashboard > Go to Appereance > then Go to Customizer."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:26
+msgid "2) In Customizer > Go to Front Page Options > Go to Banner Section."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:27
+msgid "3) For Setup Banner Section you have to create post in dashbord first."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:28
+msgid "4) In Banner Section > Enable the Toggle button > and fill the following details."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:29
+msgid "5) In this way you can set Banner Section."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:31
+msgid "Setup What We Do Section"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:34
+msgid "2) In Customizer > Go to Front Page Options > Go to What We Do Section."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:35
+msgid "3) In What We Do Section > Enable the Toggle button > and fill the following details which you want."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:36
+msgid "4) In this way you can set What We Do Section."
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:40
+msgid "Quick Customizer Settings"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:41
+#: theme-library/getting-started/tabs/help-panel.php:50
+#: theme-library/getting-started/tabs/help-panel.php:58
+#: theme-library/getting-started/tabs/help-panel.php:66
+#: theme-library/getting-started/tabs/help-panel.php:76
+#: theme-library/getting-started/tabs/help-panel.php:84
+#: theme-library/getting-started/tabs/help-panel.php:92
+msgid "Customize"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:49
+msgid "Site Logo"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:57
+msgid "Color Picker"
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:75
+msgid "Header Image "
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:83
+msgid "Footer Option "
+msgstr ""
+
+#: theme-library/getting-started/tabs/help-panel.php:91
+msgid "Front Page Option"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:15
+msgid "Food Joint WordPress Theme"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:17
+msgid "Price:"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:18
+msgid "$49"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:19
+msgid "$39"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:22
+msgid "Try Premium"
+msgstr ""
+
+#: theme-library/getting-started/tabs/link-panel.php:26
+msgid "Pro Documentation"
+msgstr ""
+
+#: theme-wizard/config.php:36
+#: theme-wizard/whizzie.php:159
+msgid "Welcome to "
+msgstr ""
+
+#: theme-wizard/config.php:38
+#: theme-wizard/whizzie.php:162
+msgid "Start Now"
+msgstr ""
+
+#: theme-wizard/config.php:43
+msgid "Plugins"
+msgstr ""
+
+#: theme-wizard/config.php:45
+msgid "Install Plugins"
+msgstr ""
+
+#: theme-wizard/config.php:50
+#: theme-wizard/whizzie.php:167
+msgid "Demo Importer"
+msgstr ""
+
+#: theme-wizard/config.php:52
+#: theme-wizard/whizzie.php:170
+msgid "Import Demo"
+msgstr ""
+
+#: theme-wizard/config.php:57
+#: theme-wizard/whizzie.php:175
+msgid "All Done"
+msgstr ""
+
+#: theme-wizard/whizzie.php:95
+msgid "More Info"
+msgstr ""
+
+#: theme-wizard/whizzie.php:121
+msgid "Visit Site"
+msgstr ""
+
+#: theme-wizard/whizzie.php:186
+msgid "Thank you for choosing our theme! We are excited to help you get started with your new website."
+msgstr ""
+
+#: theme-wizard/whizzie.php:187
+msgid "This section will guide you through setting up and customizing the theme. You can follow the steps to import demo content or adjust settings at any time to make the website look and work the way you want."
+msgstr ""
+
+#: theme-wizard/whizzie.php:194
+msgid "To get started, use the button below to import demo content and add widgets to your site. After installation, you can manage settings and customize your site using the Customizer. Enjoy your new theme!"
+msgstr ""
+
+#: theme-wizard/whizzie.php:202
+msgid "Setup Navigation Menu"
+msgstr ""
+
+#: theme-wizard/whizzie.php:203
+msgid "Follow the following Steps to Setup Menu"
+msgstr ""
+
+#: theme-wizard/whizzie.php:204
+msgid "A) Create Pages"
+msgstr ""
+
+#: theme-wizard/whizzie.php:206
+msgid "Go to Dashboard >> Pages >> Add New"
+msgstr ""
+
+#: theme-wizard/whizzie.php:207
+msgid "Enter Page Details And Save Changes"
+msgstr ""
+
+#: theme-wizard/whizzie.php:209
+msgid "B) Add Pages To Menu"
+msgstr ""
+
+#: theme-wizard/whizzie.php:211
+msgid "Go to Dashboard >> Appearance >> Menu"
+msgstr ""
+
+#: theme-wizard/whizzie.php:212
+msgid "Click On The Create Menu Option"
+msgstr ""
+
+#: theme-wizard/whizzie.php:213
+msgid "Select The Pages And Click On The Add to Menu Button"
+msgstr ""
+
+#: theme-wizard/whizzie.php:214
+msgid "Select Primary Menu From The Menu Setting"
+msgstr ""
+
+#: theme-wizard/whizzie.php:215
+msgid "Click On The Save Menu Button"
+msgstr ""
+
+#: theme-wizard/whizzie.php:219
+msgid "Setup Footer Widgets"
+msgstr ""
+
+#: theme-wizard/whizzie.php:220
+msgid "Follow the following Steps to Setup Footer Widgets"
+msgstr ""
+
+#: theme-wizard/whizzie.php:222
+msgid "Go to Dashboard >> Appearance >> Widgets"
+msgstr ""
+
+#: theme-wizard/whizzie.php:223
+msgid "Drag And Add The Widgets In The Footer Columns"
+msgstr ""
+
+#: theme-wizard/whizzie.php:263
+msgid "About"
+msgstr ""
+
+#: theme-wizard/whizzie.php:269
+msgid "Menu"
+msgstr ""
+
+#: theme-wizard/whizzie.php:282
+msgid "Contact"
+msgstr ""
